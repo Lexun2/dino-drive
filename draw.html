@@ -1,0 +1,30 @@
+<!doctype html><html lang="ru">
+<script type="module" crossorigin src="./assets/draw-BwIrAmYx.js"></script>
+<link rel="modulepreload" crossorigin href="./assets/vision_bundle-DEXTPewN.js">
+<link rel="stylesheet" crossorigin href="./assets/draw-BsWyL81p.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Draw by Eyes</title>
+<header>
+<svg width="44" height="40" viewBox="0 0 44 40"><path fill="#9475ff" d="M0 20Q22 -11 44 20Q22 51 0 20"/><circle cx="22" cy="20" r="11" fill="white"/><circle cx="22" cy="20" r="7" fill="#171821"/><circle cx="25" cy="17" r="3" fill="white"/></svg>
+<strong>Draw by Eyes</strong>
+<div class="grow"></div>
+<button id="cam" class="primary"><i data-lucide="video"></i><span>Включить камеру</span></button>
+<button id="settings" title="Настройки"><i data-lucide="settings"></i></button>
+<button id="help" title="Управление"><i data-lucide="circle-help"></i></button>
+<b></b><button id="save" title="Сохранить PNG"><i data-lucide="download"></i><span>Сохранить</span></button>
+</header>
+<main><aside id="tools"></aside>
+<section><canvas></canvas></section>
+<div id="monitor"><strong>Взгляд</strong><div id="eyes"></div><small id="signal">Камера выключена</small></div></main>
+<footer><div id="palette"></div><b></b><label>Толщина</label><input id="size" aria-label="Толщина" type="range" min="1" max="60" value="8"><output></output></footer>
+<div id="status"><i data-lucide="mouse-pointer-2"></i><span id="state">Режим мыши</span><div class="grow"></div><span id="dims"></span></div>
+<dialog><button id="close" title="Закрыть"><i data-lucide="x"></i></button><h2></h2>
+<div id="guide"><p>Смотрите на кнопку или холст. Для команды закройте глаза чуть дольше обычного и откройте.</p>
+<p><strong>Оба глаза</strong> — выбрать инструмент, начать или закончить штрих. Для квадрата отметьте два противоположных угла. Для заливки достаточно одного моргания.</p>
+<p><strong>Левый глаз</strong> — отменить действие.<br><strong>Правый глаз</strong> — повторить.</p>
+<p>Мышью рисуйте с зажатой кнопкой. Ctrl+Z и Ctrl+Y отменяют и повторяют действия.</p></div>
+<div id="prefs"><video muted playsinline hidden></video><p>Следите глазами за 9 точками, стараясь держать голову ровно. Для уточнения на панели слева включите ещё 4 точки. Видео обрабатывается на устройстве.</p>
+<label>Длительность моргания <span id="ms"></span></label><input id="delay" type="range" min="100" max="600" step="25" value="250">
+<label class="extra"><input type="checkbox" id="extra" checked> Уточнить по инструментам</label><button class="primary" id="start">Начать калибровку</button>
+<button id="stop">Отключить камеру</button><p id="error"></p></div></dialog>
+<div id="cal" hidden><div id="target"></div><span id="hint"></span><button id="cancel">Отмена · Esc</button></div><div id="cursor" hidden></div></html>
+
